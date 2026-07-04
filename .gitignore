@@ -1,0 +1,6 @@
+*.mp4
+*.raw
+*_hdr_master.json
+*.npy
+.DS_Store
+__pycache__/
